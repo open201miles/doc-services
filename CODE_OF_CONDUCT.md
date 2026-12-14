@@ -29,7 +29,7 @@ Examples of unacceptable behavior include:
 
 ### Enforcement & Reporting
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the project maintainers at **`security@ellmos.ai`** or **`security@open-bricks.org`**. All complaints will be reviewed and investigated promptly and fairly.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the project maintainers through a [detail-free conduct contact request](https://github.com/open201miles/doc-services/issues/new?title=Conduct%20contact%20request) (an issue without details; a maintainer then arranges a private channel). Please do not post sensitive details in public issues. All complaints will be reviewed and investigated promptly and fairly.
 
 ---
 
@@ -55,4 +55,13 @@ Inakzeptables Verhalten umfasst insbesondere:
 
 ### Durchsetzung & Meldung
 
-Verstöße können vertraulich an **`security@ellmos.ai`** oder **`security@open-bricks.org`** gemeldet werden. Alle Meldungen werden zeitnah und fair geprüft.
+Verstöße können über eine [detailfreie Kontaktanfrage](https://github.com/open201miles/doc-services/issues/new?title=Conduct%20contact%20request) gemeldet werden (Issue ohne Details; ein Maintainer vereinbart dann einen vertraulichen Kanal). Sensible Details bitte nicht in öffentliche Issues schreiben. Alle Meldungen werden zeitnah und fair geprüft.
+
+---
+
+<a id="attribution"></a>
+## Attribution / Quellenangabe
+
+This Code of Conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org), version 2.1, available at <https://www.contributor-covenant.org/version/2/1/code_of_conduct.html>. The Contributor Covenant is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Dieser Verhaltenskodex ist eine Bearbeitung des [Contributor Covenant](https://www.contributor-covenant.org), Version 2.1, abrufbar unter <https://www.contributor-covenant.org/version/2/1/code_of_conduct.html>. Der Contributor Covenant steht unter der Lizenz [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

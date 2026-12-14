@@ -64,7 +64,7 @@
 - INV-LOCAL-07: Multi-host cloud-sync and lock protection in `.gitignore`.
 - INV-LOCAL-08: Modern PEP 621 metadata standardisation in `pyproject.toml`.
 - INV-LOCAL-09: Version parity and immutability (0.1.1 frozen per T-20260920-167562623).
-- INV-SLA-10:   Binding 48-hour security response SLA and 5-day triage commitment.
+- INV-SLA-10:   Best-effort 48-hour security response and 5-day triage target (no contractual SLA).
 
 ## Target Personas
 

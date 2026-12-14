@@ -127,12 +127,17 @@ def test_version_parity_and_frozen_invariant():
 
 
 def test_security_policy_and_sla():
-    """Verify SECURITY.md defines 48h SLA, 5-day triage, contacts, and Zero Egress."""
+    """Verify SECURITY.md defines best-effort 48h/5-day targets, the live reporting path, and Zero Egress."""
     content = _read_text("SECURITY.md")
     assert "48 hours" in content or "48 Stunden" in content
     assert "5 business days" in content or "5 Werktagen" in content
-    assert "security@ellmos.ai" in content
-    assert "security@open-bricks.org" in content
+    assert "best effort" in content
+    # dead mailboxes (NXDOMAIN, 2026-12-14) must not come back; PVR plus detail-free fallback instead
+    for dead in ("security@ellmos.ai", "security@open-bricks.org", "lukas@open-bricks.org", "support@lukasgeiger.com"):
+        for name in ("SECURITY.md", "CODE_OF_CONDUCT.md", "CONTRIBUTING.md", "README.md", "README_de.md"):
+            assert dead not in _read_text(name), f"{dead} in {name}"
+    assert "security/advisories/new" in content
+    assert "issues/new?title=Security%20contact%20request" in content
     assert "Zero Network Egress" in content or "Zero-Egress" in content
     assert "RunAsInvoker" in content
 
