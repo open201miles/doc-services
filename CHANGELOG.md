@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security Contact Fallback & Badge Sync (2026-12-14)
+- **Undeliverable contact addresses removed:** `SECURITY.md`, `CODE_OF_CONDUCT.md` (EN/DE), `README.md` and `README_de.md` no longer name the retired `security@` mailboxes (NXDOMAIN). Security reports go through GitHub Private Vulnerability Reporting; while that form is not enabled, a detail-free "Security contact request" issue is the fallback. Conduct reports use a detail-free "Conduct contact request" issue.
+- **Best-effort response targets:** The 48h acknowledgment and 5-day triage of `INV-SLA-10` are now stated as best-effort targets, not a binding SLA (`SECURITY.md`, READMEs, `CONTRIBUTING.md`, `THIRD_PARTY_LICENSES.*`, `llms.txt`).
+- **Code of Conduct attribution:** Added the Contributor Covenant 2.1 attribution (CC BY 4.0).
+- **Test badge:** Set to the CI count of 2026-12-14 (80 passed, 6 skipped) instead of the stale 92.
+- **Contract tests** assert the new reporting paths and the attribution. Older changelog entries stay historical.
+
 ### Added & Fixed — 2026-12-06 (Pfad A — Privacy/Data-Gate, Pytest CWD-Isolation, PEP 639 & CI Hardening)
 - **Privacy & Data-Gate Hardening (`SEC-bach-rescue-tag-2026-11-22`)**:
   - Untracked `MARKETING-LOG.txt` (`git rm --cached`) and expanded `.gitignore` with Data-Gate and pytest temp patterns (`MARKETING-LOG.txt`, `*MARKETING-LOG*`, `.pytest_temp*`, `*.bachdb*`, `*export*.csv`, `*dump*`, `inbox_config*`, `TO-DECIDE-USER*`, `data/temp/`).

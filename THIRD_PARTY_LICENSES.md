@@ -34,7 +34,7 @@
 | **INV-LOCAL-07** | Multi-Host Sync Protection | `.gitignore` guards against multi-host conflict files and lock leaks. | Repository hygiene tests in `test_repository_hygiene.py`. | **VERIFIED** |
 | **INV-LOCAL-08** | PEP 621 Standardisation | `pyproject.toml` fully compliant with modern standard metadata. | Metadata verification tests in `test_metadata.py`. | **VERIFIED** |
 | **INV-LOCAL-09** | Version Parity & Immutability | Version `0.1.1` immutable and synchronized per T-20260920-167562623. | Cross-manifest parity tests in `test_repository_hygiene.py`. | **VERIFIED** |
-| **INV-SLA-10** | Security Response SLA | 48h acknowledgment SLA and 5-day initial triage commitment. | Documented in `SECURITY.md` and contract tests. | **VERIFIED** |
+| **INV-SLA-10** | Security Response Target | Best-effort 48h acknowledgment and 5-day initial triage target (no contractual SLA). | Documented in `SECURITY.md` and contract tests. | **VERIFIED** |
 
 ---
 

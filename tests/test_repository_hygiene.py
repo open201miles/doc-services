@@ -220,7 +220,11 @@ def test_code_of_conduct_and_issue_templates():
     coc = ROOT / "CODE_OF_CONDUCT.md"
     assert coc.is_file(), "CODE_OF_CONDUCT.md fehlt"
     coc_text = coc.read_text(encoding="utf-8")
-    assert "security@ellmos.ai" in coc_text and "Deutsch" in coc_text
+    assert "Deutsch" in coc_text
+    assert coc_text.count("issues/new?title=Conduct%20contact%20request") == 2, "CoC-Meldeweg fehlt (EN + DE)"
+    assert "security@ellmos.ai" not in coc_text, "tote Meldeadresse im CoC"
+    for marker in ("Contributor Covenant", "version 2.1", "CC BY 4.0"):
+        assert marker in coc_text, f"CoC-Attribution fehlt: {marker}"
 
     tpl_dir = ROOT / ".github" / "ISSUE_TEMPLATE"
     assert (tpl_dir / "bug_report.md").is_file(), "bug_report.md Template fehlt"

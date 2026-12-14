@@ -34,16 +34,16 @@
 | 0.1.x   | :white_check_mark: |
 | < 0.1.0 | :x:                |
 
-## Reporting a Vulnerability & Security SLA (INV-SLA-10)
+## Reporting a Vulnerability & Response Targets (INV-SLA-10)
 
 If you discover a security vulnerability, privacy leak, or licence entanglement in `doc-services`:
 
 1. **Do not open a public issue.**
-2. Report the vulnerability privately via GitHub Security Advisories at [https://github.com/open201miles/doc-services/security/advisories](https://github.com/open201miles/doc-services/security/advisories) or directly by email to:
-   - **`security@ellmos.ai`**
-   - **`security@open-bricks.org`**
-3. Include detailed steps to reproduce, affected files or document types, and observed behavior.
-4. **Service Level Agreement (SLA):**
-   - **Acknowledgment:** Maintainers acknowledge reports within **48 hours** (48 Stunden).
-   - **Triage & Assessment:** Initial technical assessment and triage within **5 business days** (5 Werktagen).
+2. Report the vulnerability privately via GitHub Private Vulnerability Reporting: [New repository security advisory](https://github.com/open201miles/doc-services/security/advisories/new).
+   - **Fallback if that link shows no reporting form** (private reporting is not enabled for this repository): open a [detail-free security contact request](https://github.com/open201miles/doc-services/issues/new?title=Security%20contact%20request) that contains only the words "Security contact request" - no vulnerability details, logs, paths or data. A maintainer will then arrange a private channel.
+   - There is currently no monitored security mailbox; please do not report by e-mail and never put vulnerability details into a public issue.
+3. In the private channel, include detailed steps to reproduce, affected files or document types, and observed behavior.
+4. **Response targets (best effort, not a contractual SLA):**
+   - **Acknowledgment:** Maintainers aim to acknowledge reports within **48 hours** (48 Stunden).
+   - **Triage & Assessment:** Initial technical assessment and triage are targeted within **5 business days** (5 Werktagen).
    - **Remediation & Disclosure:** Coordinated bugfixes and automated regression tests prior to public advisory release.

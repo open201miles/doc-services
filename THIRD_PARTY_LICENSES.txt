@@ -25,7 +25,7 @@ INV-LOCAL-06: CI Workflow Hardening (Timeout limits & concurrency guard)  [VERIF
 INV-LOCAL-07: Multi-Host Sync Protection (.gitignore conflict patterns)   [VERIFIED]
 INV-LOCAL-08: PEP 621 Standardisation (Complete metadata & URLs)          [VERIFIED]
 INV-LOCAL-09: Version Parity & Immutability (0.1.1 frozen per policy)      [VERIFIED]
-INV-SLA-10:   Security Response SLA (Binding 48h acknowledgment, 5d triage) [VERIFIED]
+INV-SLA-10:   Security Response Target (best-effort 48h acknowledgment, 5d triage) [VERIFIED]
 
 --------------------------------------------------------------------------------
 2. COMPONENT LICENSES SUMMARY

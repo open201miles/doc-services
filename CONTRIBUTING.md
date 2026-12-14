@@ -22,7 +22,7 @@ Contributions must preserve the repository's core runtime invariants:
 - **INV-LOCAL-07 (Multi-Host Sync Protection):** `.gitignore` must guard against cloud-sync conflict copies and lock leaks across multi-device developer fleets.
 - **INV-LOCAL-08 (PEP 621 Standardisation):** Package configuration and URLs in `pyproject.toml` adhere to standard modern packaging specifications.
 - **INV-LOCAL-09 (Version Immutability per T-20260920-167562623):** Maintenance and marketing runs (Pfad A / Pfad B) must **never** bump the `version` field. Version increments are reserved exclusively for dedicated, authorized release cycles.
-- **INV-SLA-10 (48h Security Response SLA):** Maintainers commit to a binding 48-hour response SLA and 5-day triage commitment for security and privacy reports.
+- **INV-SLA-10 (48h Security Response Target):** Maintainers aim to respond to security and privacy reports within 48 hours and to triage them within 5 days, on a best-effort basis (no contractual SLA).
 
 ### 2. Development Workflow (Plan D)
 
@@ -66,7 +66,7 @@ Jeder Beitrag muss die folgenden Laufzeit- und Governance-Invarianten zwingend e
 - **INV-LOCAL-07 (Multi-Host-Schutz):** Gehärtetes `.gitignore` verhindert das Einchecken von Cloud-Sync-Konfliktkopien und Sperrdateien.
 - **INV-LOCAL-08 (PEP 621 Standardisierung):** Standardkonforme Metadaten in `pyproject.toml`.
 - **INV-LOCAL-09 (Versions-Immutabilität nach T-20260920-167562623):** Pfad-A- und Pfad-B-Läufe verändern **niemals** das `version`-Feld.
-- **INV-SLA-10 (48h Sicherheits-SLA):** Verbindliche 48-Stunden-Reaktionszeit für Sicherheits- und Integritätsmeldungen.
+- **INV-SLA-10 (48h-Sicherheits-Reaktionsziel):** Angestrebte 48-Stunden-Reaktionszeit für Sicherheits- und Integritätsmeldungen, nach bestem Bemühen (keine vertragliche Zusage).
 
 ### 2. Lokaler Entwicklungsablauf (Plan D)
 

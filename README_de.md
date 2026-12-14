@@ -6,7 +6,7 @@
 [![Geprüft: 2026-12-06](https://img.shields.io/badge/gepr%C3%BCft-2026--12--06-brightgreen.svg)](CHANGELOG.md)
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
 [![CI](https://img.shields.io/badge/CI-passing-brightgreen.svg)](.github/workflows/ci.yml)
-[![Tests](https://img.shields.io/badge/Tests-92%20bestanden%20%7C%20100%25-brightgreen.svg)](tests/)
+[![Tests: 80 bestanden, 6 übersprungen (CI 2026-12-14)](https://img.shields.io/badge/Tests-80%20bestanden%20%7C%206%20%C3%BCbersprungen%20%28CI%202026--12--14%29-brightgreen.svg)](tests/)
 [![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](pyproject.toml)
 [![Plattform](https://img.shields.io/badge/Plattform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](pyproject.toml)
 [![Typisierung: py.typed](https://img.shields.io/badge/Typisierung-py.typed-blue.svg)](doc_services/py.typed)
@@ -14,7 +14,7 @@
 [![Datenschutz: 100% Zero-Egress](https://img.shields.io/badge/Datenschutz-100%25%20Zero--Egress-success.svg)](SECURITY.md)
 [![Zero-Copyleft: AGPL--Frei](https://img.shields.io/badge/Zero--Copyleft-AGPL--Frei-success.svg)](tests/test_no_agpl.py)
 [![Sicherheit: RunAsInvoker](https://img.shields.io/badge/Sicherheit-RunAsInvoker-blue.svg)](SECURITY.md)
-[![Sicherheits-SLA](https://img.shields.io/badge/Sicherheits--SLA-48h%20SLA%20%7C%205d%20Triage-blue.svg)](SECURITY.md)
+[![Sicherheits-Reaktionsziel: 48h / 5d Triage, best effort](https://img.shields.io/badge/Sicherheit-48h%20%7C%205d%20Triage%20%28best%20effort%29-blue.svg)](SECURITY.md)
 [![Drittanbieter: Geprüft](https://img.shields.io/badge/Drittanbieter-gepr%C3%BCft%20%7C%20100%25%20permissiv-green.svg)](THIRD_PARTY_LICENSES.md)
 [![Level 1 SBOM](https://img.shields.io/badge/SBOM-Level%201%20(Plain%20Text)-blue.svg)](THIRD_PARTY_LICENSES.txt)
 [![Verhaltenskodex](https://img.shields.io/badge/Verhaltenskodex-Contributor%20Covenant-blue.svg)](CODE_OF_CONDUCT.md)
@@ -185,7 +185,7 @@ flowchart TD
 |   - Human-in-the-Loop Umsortierung: umsortierung_vorschlagen() (INV-LOCAL-09)          |
 |   - Zero-Egress Offline-Isolation: 100% lokale Ausführung (INV-LOCAL-01)               |
 |   - Unprivilegierte Ausführung: RunAsInvoker Standard-Benutzerrechte (INV-LOCAL-02)    |
-|   - Verbindliche Sicherheits-SLA: 48h Reaktionszeit, 5 Tage Triage (INV-SLA-10)        |
+|   - Sicherheits-Reaktionsziel (best effort): 48h, 5 Tage Triage (INV-SLA-10)           |
 +========================================================================================+
 | INVARIANTEN: INV-LOCAL-01 | INV-LOCAL-02 | INV-LOCAL-03 | INV-LOCAL-04 | INV-LOCAL-05 |
 |              INV-LOCAL-06 | INV-LOCAL-07 | INV-LOCAL-08 | INV-LOCAL-09 | INV-SLA-10   |
@@ -335,7 +335,7 @@ stateDiagram-v2
 | **Token-Effizienz** | **Optimal (bis zu 17,8x Ersparnis)**| Standard | Erhebliche Tokenblähung | Variabel |
 | **Ausgabeform-Filter** | **Ja (`text` vs `markdown`)** | Nein | Nein | Nein |
 | **RunAsInvoker unprivilegiert**| **Ja (Zertifiziert)** | Ja | Ja | N/A (Server-seitig) |
-| **Verbindliche 48h-SLA** | **Ja (Dokumentiert)** | Best-Effort | Community-Forum | Enterprise-Vertrag ($$$) |
+| **Dokumentiertes 48h-Reaktionsziel** | **Ja (Best-Effort, keine vertragliche SLA)** | Best-Effort | Community-Forum | Enterprise-Vertrag ($$$) |
 
 ---
 
@@ -353,7 +353,7 @@ Jede Ausführung von `doc-services` unterliegt 10 strikten Invarianten:
 - **`INV-LOCAL-07` Multi-Host-Schutz:** Gehärtete `.gitignore` blockiert Cloud-Sync-Konfliktdateien und Locks.
 - **`INV-LOCAL-08` PEP 621 Standardisierung:** Vollständige Metadaten und Pytest-Flags in `pyproject.toml`.
 - **`INV-LOCAL-09` Versions-Immutabilität:** Version `0.1.1` unverändert fixiert nach T-20260920-167562623.
-- **`INV-SLA-10` 48h Sicherheits-SLA:** Verbindliche 48-Stunden-Reaktion und 5 Tage Triage für Sicherheitsmeldungen.
+- **`INV-SLA-10` 48h-Sicherheits-Reaktionsziel:** Angestrebt sind 48 Stunden bis zur Rückmeldung und 5 Tage bis zur Triage, nach bestem Bemühen (keine vertragliche Zusage).
 
 ---
 
@@ -549,8 +549,8 @@ Alle genutzten Komponenten unterliegen permissiven Lizenzen (MIT, BSD-3-Clause, 
 - **Zero Network Egress:** 100% offline; öffnet keine Netzwerkports und sendet keine Telemetrie.
 - **RunAsInvoker:** Läuft vollständig im unprivilegierten Benutzerbereich (`INV-LOCAL-02`).
 - **Begrenzte Inhaltsprüfung:** Dateiprüfung begrenzt das Einlesen auf 2 MiB plus ein Byte zum Schutz vor Denial-of-Service.
-- **48h Sicherheits-SLA:** Verbindliche Rückmeldung innerhalb von 48 Stunden und Erstbewertung innerhalb von 5 Werktagen (`INV-SLA-10`).
-- **Meldewege:** Über GitHub Advisories oder per E-Mail an `security@ellmos.ai` und `security@open-bricks.org`.
+- **48h-Sicherheits-Reaktionsziel (best effort):** Angestrebt sind eine Rückmeldung innerhalb von 48 Stunden und eine Erstbewertung innerhalb von 5 Werktagen (`INV-SLA-10`); keine vertragliche Zusage.
+- **Meldewege:** Vertraulich über [GitHub Private Vulnerability Reporting](https://github.com/open201miles/doc-services/security/advisories/new); solange dieses Formular nicht aktiviert ist, gilt der detailfreie Ausweichweg aus [SECURITY.md](SECURITY.md). Es gibt kein überwachtes Sicherheitspostfach.
 
 ---
 
