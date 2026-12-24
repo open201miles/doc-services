@@ -26,7 +26,7 @@
   - **Definition of Done:** Vollständige Dokumentation externer System-Tools, die außerhalb des Python-Pakets liegen; Absicherung in `THIRD_PARTY_LICENSES.md`.
 
 - [ ] **TASK-DOC-02: Rechtliche Haftungs- und SLA-Bestätigung** (`effort=low`, `scope=legal`, priority `normal`).
-  - **Ziel:** Gesetzlichen Haftungsausschluss (§ 521 BGB Gefälligkeitsrecht) und verbindliche Sicherheits-SLA (48h Erstkontakt, 5 Tage Triage) final mit dem Projekt-Owner bestätigen.
+  - **Ziel:** Gesetzlichen Haftungsausschluss (§ 521 BGB Gefälligkeitsrecht) und angestrebte Sicherheits-SLA (48h Erstkontakt, 5 Tage Triage) final mit dem Projekt-Owner bestätigen.
   - **Definition of Done:** Abstimmung mit dem Repositoriums-Inhaber dokumentiert.
 
 ## Abgeschlossene Aufgaben
