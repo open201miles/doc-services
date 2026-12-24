@@ -29,7 +29,7 @@
 1. [Kernkonzept & Identität](#kernkonzept--identität)
 2. [Visuelle Architektur-Topologie & Entkoppelte Schichten](#systemarchitektur)
 3. [Extraktions-, OCR- und Datenschutz-Lebenszyklus](#extraktions--ocr--und-datenschutz-lebenszyklus)
-4. [Ziel-Personas & Suchanfragen mit hoher Absicht](#ziel-personas--suchanfragen)
+4. [Ziel-Personas](#ziel-personas--suchanfragen)
 5. [Eigenschaften im Überblick](#vergleichsmatrix--alternativen)
 6. [Governance- & Laufzeit-Invarianten](#governance--laufzeit-invarianten)
 7. [Zellendeduplizierung & Token-Ökonomie](#zellendeduplizierung--token-ökonomie)
@@ -283,7 +283,8 @@ stateDiagram-v2
 ---
 
 <a id="sec-04"></a><a id="ziel-personas--suchanfragen"></a><a id="target-personas--discoverability"></a>
-## 4. Ziel-Personas & Suchanfragen mit hoher Absicht
+<a id="4-ziel-personas--suchanfragen-mit-hoher-absicht"></a>
+## 4. Ziel-Personas
 
 `doc-services` ist auf vier zentrale Entwickler- und Governance-Zielgruppen zugeschnitten:
 
