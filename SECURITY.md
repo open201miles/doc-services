@@ -1,5 +1,9 @@
 # Security Policy — doc-services
 
+> **Response times:** This is a small open-source project. All response times named in this repository are goals, not commitments.
+>
+> **Antwortzeiten:** Dies ist ein kleines Open-Source-Projekt. Alle in diesem Repository genannten Antwortzeiten sind Ziele, keine Zusagen.
+
 ## Overview
 
 `doc-services` provides document extraction to text and Markdown, AGPL-free OCR, and content-based privacy screening for local LLM pipelines and autonomous agents. Security in `doc-services` focuses on local-first processing, zero external network egress, strict licence compliance (AGPL avoidance), content data protection, and unprivileged user-mode execution.
