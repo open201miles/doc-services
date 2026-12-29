@@ -76,7 +76,7 @@
     <!-- Category & Org Pill -->
     <rect x="0" y="0" width="240" height="26" rx="13" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2" opacity="0.95"/>
     <circle cx="14" cy="13" r="4" fill="#38bdf8" filter="url(#softGlow)"/>
-    <text x="26" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#94a3b8" letter-spacing="1.5">ELLMOS-AI  •  CORE SERVICE</text>
+    <text x="26" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#94a3b8" letter-spacing="1.5">MILE201  •  CORE SERVICE</text>
 
     <!-- Main Title -->
     <text x="0" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#ffffff" letter-spacing="-0.8">doc-services</text>
