@@ -3,19 +3,14 @@
 # doc-services
 
 [![Version](https://img.shields.io/badge/Version-0.1.1-blue.svg)](pyproject.toml)
-[![Geprüft: 2026-12-06](https://img.shields.io/badge/gepr%C3%BCft-2026--12--06-brightgreen.svg)](CHANGELOG.md)
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
-[![CI](https://img.shields.io/badge/CI-passing-brightgreen.svg)](.github/workflows/ci.yml)
-[![Tests: 80 bestanden, 6 übersprungen (CI 2026-12-14)](https://img.shields.io/badge/Tests-80%20bestanden%20%7C%206%20%C3%BCbersprungen%20%28CI%202026--12--14%29-brightgreen.svg)](tests/)
 [![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](pyproject.toml)
 [![Plattform](https://img.shields.io/badge/Plattform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](pyproject.toml)
 [![Typisierung: py.typed](https://img.shields.io/badge/Typisierung-py.typed-blue.svg)](doc_services/py.typed)
 [![Code-Stil: ruff](https://img.shields.io/badge/Code--Stil-ruff-000000.svg)](https://github.com/astral-sh/ruff)
-[![Datenschutz: 100% Zero-Egress](https://img.shields.io/badge/Datenschutz-100%25%20Zero--Egress-success.svg)](SECURITY.md)
 [![Zero-Copyleft: AGPL--Frei](https://img.shields.io/badge/Zero--Copyleft-AGPL--Frei-success.svg)](tests/test_no_agpl.py)
 [![Sicherheit: RunAsInvoker](https://img.shields.io/badge/Sicherheit-RunAsInvoker-blue.svg)](SECURITY.md)
 [![Sicherheits-Reaktionsziel: 48h / 5d Triage, best effort](https://img.shields.io/badge/Sicherheit-48h%20%7C%205d%20Triage%20%28best%20effort%29-blue.svg)](SECURITY.md)
-[![Drittanbieter: Geprüft](https://img.shields.io/badge/Drittanbieter-gepr%C3%BCft%20%7C%20100%25%20permissiv-green.svg)](THIRD_PARTY_LICENSES.md)
 [![Level 1 SBOM](https://img.shields.io/badge/SBOM-Level%201%20(Plain%20Text)-blue.svg)](THIRD_PARTY_LICENSES.txt)
 [![Verhaltenskodex](https://img.shields.io/badge/Verhaltenskodex-Contributor%20Covenant-blue.svg)](CODE_OF_CONDUCT.md)
 [![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-green.svg)](LICENSE)
@@ -34,8 +29,8 @@
 1. [Kernkonzept & Identität](#kernkonzept--identität)
 2. [Visuelle Architektur-Topologie & Entkoppelte Schichten](#systemarchitektur)
 3. [Extraktions-, OCR- und Datenschutz-Lebenszyklus](#extraktions--ocr--und-datenschutz-lebenszyklus)
-4. [Ziel-Personas & Suchanfragen mit hoher Absicht](#ziel-personas--suchanfragen)
-5. [Vergleichsmatrix gegenüber Alternativen](#vergleichsmatrix--alternativen)
+4. [Ziel-Personas](#ziel-personas--suchanfragen)
+5. [Eigenschaften im Überblick](#vergleichsmatrix--alternativen)
 6. [Governance- & Laufzeit-Invarianten](#governance--laufzeit-invarianten)
 7. [Zellendeduplizierung & Token-Ökonomie](#zellendeduplizierung--token-ökonomie)
 8. [AGPL-freie PDF-Verarbeitung & Engine-Isolation](#agpl-freie-pdf-verarbeitung--engine-isolation)
@@ -288,7 +283,8 @@ stateDiagram-v2
 ---
 
 <a id="sec-04"></a><a id="ziel-personas--suchanfragen"></a><a id="target-personas--discoverability"></a>
-## 4. Ziel-Personas & Suchanfragen mit hoher Absicht
+<a id="4-ziel-personas--suchanfragen-mit-hoher-absicht"></a>
+## 4. Ziel-Personas
 
 `doc-services` ist auf vier zentrale Entwickler- und Governance-Zielgruppen zugeschnitten:
 
@@ -305,8 +301,6 @@ stateDiagram-v2
   - *Bedarf:* Transparente Berichterstattung über verfügbare Werkzeuge, damit Agentensysteme (wie ellmos, Claude, Codex, Antigravity) fehlende Bibliotheken diagnostizieren können.
   - *Lösung:* Dynamischer `lagebericht()` mit genauer Diagnose und Installationsanweisungen.
 
-### Suchanfragen mit hoher Absicht (Bilingual DE & EN)
-
 #### Deutsche Entwickler- und Compliance-Abfragen
 1. "word tabellenzellen zusammengefuehrt deduplizieren python"
 2. "datenschutz pruefung dokumenteninhalt python fail closed"
@@ -322,20 +316,20 @@ stateDiagram-v2
 ---
 
 <a id="sec-05"></a><a id="vergleichsmatrix--alternativen"></a>
-## 5. Vergleichsmatrix gegenüber Alternativen
+## 5. Eigenschaften im Überblick
 
-| Funktion / Dimension | doc-services | PyMuPDF-Werkzeuge (fitz) | Naives python-docx | Cloud-Dokumenten-APIs |
-|---|---|---|---|---|
-| **Lizenzintegrität** | **MIT (100% permissiv)** | AGPL-3.0 (Virales Copyleft) | MIT | Proprietär / Vendor Lock-in |
-| **Zellendeduplizierung** | **Ja (XML `tc`-Identität)** | N/A (nur PDF) | Nein (Spaltenvervielfachung)| Variabel / Blackbox |
-| **Inhalts-Datenschutz** | **Ja (Fail-closed Ampel)** | Nein | Nein | Nein (Daten gehen an Cloud)|
-| **AGPL-Risiko** | **0% (Test-gesichert)** | 100% (AGPL Zwang) | 0% | N/A |
-| **Lernende Präferenzkette** | **Ja (`profil` vs `config`)**| Nein (Einzeltreiber) | Nein (Einzeltreiber) | Nein |
-| **Zero-Egress Isolation** | **Ja (100% Offline)** | Ja | Ja | Nein (Netzwerk-Zwang) |
-| **Token-Effizienz** | **Optimal (bis zu 17,8x Ersparnis)**| Standard | Erhebliche Tokenblähung | Variabel |
-| **Ausgabeform-Filter** | **Ja (`text` vs `markdown`)** | Nein | Nein | Nein |
-| **RunAsInvoker unprivilegiert**| **Ja (Zertifiziert)** | Ja | Ja | N/A (Server-seitig) |
-| **Dokumentiertes 48h-Reaktionsziel** | **Ja (Best-Effort, keine vertragliche SLA)** | Best-Effort | Community-Forum | Enterprise-Vertrag ($$$) |
+| Funktion / Dimension | doc-services |
+|---|---|
+| **Lizenzintegrität** | **MIT (100% permissiv)** |
+| **Zellendeduplizierung** | **Ja (XML `tc`-Identität)** |
+| **Inhalts-Datenschutz** | **Ja (Fail-closed Ampel)** |
+| **AGPL-Risiko** | **0% (Test-gesichert)** |
+| **Lernende Präferenzkette** | **Ja (`profil` vs `config`)**|
+| **Zero-Egress Isolation** | **Ja (100% Offline)** |
+| **Token-Effizienz** | **Optimal (bis zu 17,8x Ersparnis)**|
+| **Ausgabeform-Filter** | **Ja (`text` vs `markdown`)** |
+| **RunAsInvoker unprivilegiert**| **Ja** |
+| **Dokumentiertes 48h-Reaktionsziel** | **Ja (Best-Effort, keine vertragliche SLA)** |
 
 ---
 

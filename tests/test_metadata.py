@@ -240,7 +240,6 @@ def test_comparative_matrix_sections():
     for content, lang in [(en_content, "EN"), (de_content, "DE")]:
         assert "PyMuPDF" in content, f"Missing PyMuPDF comparison in {lang}"
         assert "python-docx" in content, f"Missing python-docx comparison in {lang}"
-        assert "Cloud" in content, f"Missing Cloud comparison in {lang}"
 
 
 def test_governance_invariants_table():
@@ -375,7 +374,6 @@ def test_final_gate_check_compliance():
         )
         assert res.returncode == 0, f"Final Gate Check failed:\n{res.stdout}\n{res.stderr}"
         assert "10 PASS, 0 FAIL, 0 WARN" in res.stdout
-
 
 
 def test_terminal_workflow_svg_asset_present():

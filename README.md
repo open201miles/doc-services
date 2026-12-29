@@ -3,19 +3,14 @@
 # doc-services
 
 [![Version](https://img.shields.io/badge/version-0.1.1-blue.svg)](pyproject.toml)
-[![Verified: 2026-12-06](https://img.shields.io/badge/verified-2026--12--06-brightgreen.svg)](CHANGELOG.md)
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
-[![CI](https://img.shields.io/badge/CI-passing-brightgreen.svg)](.github/workflows/ci.yml)
-[![Tests: 80 passed, 6 skipped (CI 2026-12-14)](https://img.shields.io/badge/tests-80%20passed%20%7C%206%20skipped%20%28CI%202026--12--14%29-brightgreen.svg)](tests/)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](pyproject.toml)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](pyproject.toml)
 [![Type Checking: py.typed](https://img.shields.io/badge/typing-py.typed-blue.svg)](doc_services/py.typed)
 [![Code style: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
-[![Privacy: 100% Zero-Egress](https://img.shields.io/badge/privacy-100%25%20Zero--Egress-success.svg)](SECURITY.md)
 [![Zero-Copyleft: AGPL--Free](https://img.shields.io/badge/Zero--Copyleft-AGPL--Free-success.svg)](tests/test_no_agpl.py)
 [![Security: RunAsInvoker](https://img.shields.io/badge/security-RunAsInvoker-blue.svg)](SECURITY.md)
 [![Security response: 48h / 5d triage, best effort](https://img.shields.io/badge/security-48h%20%7C%205d%20triage%20%28best%20effort%29-blue.svg)](SECURITY.md)
-[![Third-Party: Audited](https://img.shields.io/badge/third--party-audited%20%7C%20100%25%20permissive-green.svg)](THIRD_PARTY_LICENSES.md)
 [![Level 1 SBOM](https://img.shields.io/badge/SBOM-Level%201%20(Plain%20Text)-blue.svg)](THIRD_PARTY_LICENSES.txt)
 [![Code of Conduct](https://img.shields.io/badge/Code%20of%20Conduct-Contributor%20Covenant-blue.svg)](CODE_OF_CONDUCT.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
@@ -34,8 +29,8 @@ English · [Deutsche Fassung](README_de.md) · [Security Policy](SECURITY.md) ·
 1. [Executive Summary & Core Identity](#core-concept--identity)
 2. [Visual Architecture Topology & Decoupled Layers](#system-architecture)
 3. [Extraction, OCR & Privacy Lifecycle Sequence](#extraction-ocr-privacy-lifecycle)
-4. [Target Personas & High-Intent SEO Queries](#target-personas--discoverability-queries)
-5. [Comparative Matrix vs. Alternatives](#comparative-matrix--alternatives)
+4. [Target Personas](#target-personas--discoverability-queries)
+5. [At a glance](#comparative-matrix--alternatives)
 6. [Governance & Runtime Invariants Matrix](#governance--runtime-invariants-matrix)
 7. [Merged Cell Deduplication & Token Economy](#merged-cell-deduplication--token-economy)
 8. [AGPL-Free PDF Rendering & Engine Isolation](#agpl-free-pdf-rendering--engine-isolation)
@@ -288,7 +283,8 @@ stateDiagram-v2
 ---
 
 <a id="sec-04"></a><a id="target-personas--discoverability-queries"></a><a id="target-personas--discoverability"></a>
-## 4. Target Personas & High-Intent SEO Queries
+<a id="4-target-personas--high-intent-seo-queries"></a>
+## 4. Target Personas
 
 `doc-services` serves four core engineering and compliance personas:
 
@@ -305,8 +301,6 @@ stateDiagram-v2
   - *Need:* Honest tool capabilities reporting that allows autonomous swarms (e.g. ellmos, Claude, Codex, Antigravity) to reason over missing dependencies.
   - *Solution:* Dynamic `lagebericht()` reporting missing optional packages with actionable installation remedies.
 
-### High-Intent Search Queries (Bilingual EN & DE)
-
 #### Developer & Ingestion Queries (English)
 1. "python docx merged cell token duplication fix"
 2. "agpl free pdf text extraction python pypdfium2"
@@ -322,20 +316,20 @@ stateDiagram-v2
 ---
 
 <a id="sec-05"></a><a id="comparative-matrix--alternatives"></a>
-## 5. Comparative Matrix vs. Alternatives
+## 5. At a glance
 
-| Feature / Dimension | doc-services | PyMuPDF Tools (fitz) | Naive python-docx | Cloud Document APIs |
-|---|---|---|---|---|
-| **License Integrity** | **MIT (100% Permissive)** | AGPL-3.0 (Viral Copyleft) | MIT | Proprietary Vendor Lock-in |
-| **Merged Cell Deduplication** | **Yes (`tc` element identity)** | N/A (PDF only) | No (Column duplication) | Variable / Blackbox |
-| **Content Privacy Gate** | **Yes (Fail-closed traffic-light)** | No | No | No (Transmits data to cloud) |
-| **AGPL Infection Risk** | **0% (Enforced by tests)** | 100% (AGPL requirement) | 0% | N/A |
-| **Learning Preference Chain** | **Yes (`profil` vs `config`)** | No (Single engine) | No (Single engine) | No |
-| **Zero-Egress Isolation** | **Yes (100% Offline)** | Yes | Yes | No (Mandatory network egress) |
-| **Token Economy** | **Optimal (Up to 17.8x saving)** | Standard | Severe bloat in tables | Variable |
-| **Output Narrowing (`produces`)** | **Yes (`text` vs `markdown`)** | No | No | No |
-| **RunAsInvoker Unprivileged** | **Yes (Certified)** | Yes | Yes | N/A (Server-side) |
-| **Documented 48h Security Response Target** | **Yes (best effort, no contractual SLA)** | Best-effort | Community-only | Enterprise Tier ($$$) |
+| Feature / Dimension | doc-services |
+|---|---|
+| **License Integrity** | **MIT (100% Permissive)** |
+| **Merged Cell Deduplication** | **Yes (`tc` element identity)** |
+| **Content Privacy Gate** | **Yes (Fail-closed traffic-light)** |
+| **AGPL Infection Risk** | **0% (Enforced by tests)** |
+| **Learning Preference Chain** | **Yes (`profil` vs `config`)** |
+| **Zero-Egress Isolation** | **Yes (100% Offline)** |
+| **Token Economy** | **Optimal (Up to 17.8x saving)** |
+| **Output Narrowing (`produces`)** | **Yes (`text` vs `markdown`)** |
+| **RunAsInvoker Unprivileged** | **Yes** |
+| **Documented 48h Security Response Target** | **Yes (best effort, no contractual SLA)** |
 
 ---
 
